@@ -1,0 +1,1 @@
+### 4) Voltage-Gated Sodium Channels Regulating Action Potential Generation in Itch-, Nociceptive-, and Low-Threshold Mechanosensitive Cutaneous C-Fibers. Jurcakova D, Ru F, Kollarik M, Sun H, Krajewski J, Undem BJ. Mol Pharmacol. 2018, 94:1047-1056
