@@ -1,4 +1,4 @@
-## papers
+## Papers
 
 #### 1) The Itch-Scratch Cycle: A Review of the Mechanisms. Rinaldi G. Dermatol Pract Concept. 2019, 9:90-97. 
 
@@ -10,9 +10,11 @@
 ## Concepts to understand 
 
 #### Peripheral nerves
+#### Small and large fibers 
 #### Itch
 #### Cell membrane excitability
 #### Action potential 
 #### Voltage-gated ion channels
 #### Subtypes of sodium channels
 #### Perception threshold tracking experiments
+#### UP/DOWN method for estimating the perception threshold 
