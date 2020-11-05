@@ -6,7 +6,7 @@ https://github.com/jennytigerholm/ITCH--student-project-2020-/blob/main/Itch_stu
 
 The subject will be asked to describe and rate the sensation of the electrical input. The experiment will
 be performed with and without charge balancing of the electrical stimulation. The order of
-the electrical stimulation pulse shapes and the electrode will be randomized.
+the electrical stimulation pulse shapes will be randomized.
 
 ## Estimation method
 The perception and pain thresholds are estimated by the UP/DOWN method. The inter-stimulus interval will be randomly distributed between 2 and 3 seconds. 
