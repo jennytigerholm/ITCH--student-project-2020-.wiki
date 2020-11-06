@@ -9,11 +9,8 @@
 
 ## Concepts to understand 
 
-#### Peripheral nerves
-#### Small and large fibers 
-#### Itch
-#### Cell membrane excitability
-#### Action potential 
+#### Electrical stimulation on the skin 
+#### Phantom limb pain 
 #### Voltage-gated ion channels
 #### Subtypes of sodium channels
 #### Perception threshold tracking experiments
