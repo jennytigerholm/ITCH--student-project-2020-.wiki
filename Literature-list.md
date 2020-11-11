@@ -10,8 +10,5 @@
 ## Concepts to understand 
 
 #### Electrical stimulation on the skin 
-#### Phantom limb pain 
-#### Voltage-gated ion channels
-#### Subtypes of sodium channels
 #### Perception threshold tracking experiments
 #### UP/DOWN method for estimating the perception threshold 
