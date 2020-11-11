@@ -6,9 +6,13 @@
 
 #### 3) Electrically evoked itch in humans. Ikoma A, Handwerker H, Miyachi Y, Schmelz M. Pain. 2005, 113:148-54. 
 
+#### 4) Measurement of axonal excitability: Consensus guideline, Matthew C Kiernan, Hugh Bostock, Susanna B Park, Ryuji Kaji, Christian Krarup, Arun V Krishnan, Satoshi Kuwabara, Cindy Shin-Yi Lin, Sonoko Misawa, Mihai Moldovan, Jiaying Sung, Steve Vucic, Brian J Wainger, Stephen Waxman, David Burke, Clin Neurophysiol, 2020, 131:308-323
 
 ## Concepts to understand 
 
 #### Electrical stimulation on the skin 
+#### Excitability 
+#### Subtypes of voltage-gated ion ion channels
 #### Perception threshold tracking experiments
-#### UP/DOWN method for estimating the perception threshold 
+#### UP/DOWN method for estimating the perception threshold and the pain threshold 
+#### Charge-balancing the electrical stimulus 
