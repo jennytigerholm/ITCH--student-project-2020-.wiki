@@ -8,6 +8,10 @@
 
 #### 4) Measurement of axonal excitability: Consensus guideline, Matthew C Kiernan, Hugh Bostock, Susanna B Park, Ryuji Kaji, Christian Krarup, Arun V Krishnan, Satoshi Kuwabara, Cindy Shin-Yi Lin, Sonoko Misawa, Mihai Moldovan, Jiaying Sung, Steve Vucic, Brian J Wainger, Stephen Waxman, David Burke, Clin Neurophysiol, 2020, 131:308-323
 
+#### 5) Preferential activation of small cutaneous fibers through small pin electrode also depends on the shape of a long duration electrical current, Hugosdottir R, Mørch CD, Andersen OK, Helgason T, Arendt-Nielsen L., BMC Neurosci. 2019, 20:48.
+
+#### 6)
+
 ## Concepts to understand 
 
 #### Electrical stimulation on the skin 
