@@ -10,7 +10,7 @@
 
 #### 5) Preferential activation of small cutaneous fibers through small pin electrode also depends on the shape of a long duration electrical current, Hugosdottir R, Mørch CD, Andersen OK, Helgason T, Arendt-Nielsen L., BMC Neurosci. 2019, 20:48.
 
-#### 6)
+#### 6) Altered excitability of small cutaneous nerve fibers during cooling assessed with the perception threshold tracking technique. Hugosdottir R, Mørch CD, Jørgensen CK, Nielsen CW, Olsen MV, Pedersen MJ, Tigerholm J.
 
 ## Concepts to understand 
 
